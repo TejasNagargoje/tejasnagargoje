@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Tejas Nagargoje
+2nd-year BTech Computer Science student, India.
 
-<!--
-**TejasNagargoje/tejasnagargoje** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I'm working on
+Learning web security hands-on — solving labs on PortSwigger Web Security Academy
+Building a small web-vulnerability scanner in Python
+Solving challenges on picoCTF
+Interests
+Web and systems security
+Secure software engineering
+Goals
+Become a strong software engineer, focused on building and securing real systems
+Keep learning by building: projects, labs, and CTF challenges every week
